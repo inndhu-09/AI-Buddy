@@ -1,6 +1,6 @@
 # AI Learning Buddy — Capstone Project
 
-**Persona:** Inndhu Sree
+**Persona:** CHERUKURU INNDHU SREE
 **Topic:** Machine Learning Fundamentals
 **Program:** AI EMPOW(H)ER Program
 
